@@ -1,31 +1,50 @@
-# public int RefreshProfileList()
+# public int RefreshSceneList()
 
-## # * Des
-> *No known rate limit*
+## Description
+> Get the newest scene setting from audience web server
 
-## Request
-> **Authenticated**: No
-> 
-> **Method**: `GET`
-> 
-> **Host**: `www.valvesoftware.com`
-> 
-> **Path**: `/about/stats`
+## Parameter
+> None
 
-## Response
-> ### 200 OK
-> | **Name** | **Type** | **Description** |
-> |:---|:---|:---|
-> | `users_online` | string | The amount of users that are currently online on Steam |
-> | `users_ingame` | string | The amount of users that are currently in-game on Steam  |
+## Error Code & Message
+> | **Error Code** | **Error Message** |
+> |:---|:---|
+> | 401 | error message template |
 
 ## Example
-```
-GET https://www.valvesoftware.com/about/stats
-```
-```json
+```C#
+public void Refresh()
 {
-    "users_online": "22,543,713",
-    "users_ingame": "5,877,854"
+    var error_code = AudienceSDK.Audience.Context.RefreshSceneList();
+    Debug.LogFormat("AudienceSDK.RefreshSceneList: {0}", error_code);
 }
+```
+
+# public int LoadScene()
+
+## Description
+> Load the scene you want to start your live stream with
+
+## Parameter
+> | **Attribute** | **Parameter** |
+> |:---|:---|
+> | String | scene_id |
+
+## Error Code & Message
+> | **Error Code** | **Error Message** |
+> |:---|:---|
+> | 401 | error message template |
+
+## Example
+```C#
+public void LoadScene()
+{
+    var error_code = AudienceSDK.Audience.Context.LoadScene(this.CachedProfiles[sceneIndex].SceneId);
+                Debug.LogFormat("AudienceSDK.LoadProfile: {0}", error_code);
+            }
+            else
+            {
+                Debug.LogFormat("Scene:{0} not found.", configData.sceneName);
+            }
+        }
 ```
