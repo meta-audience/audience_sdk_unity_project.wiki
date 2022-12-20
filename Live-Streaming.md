@@ -7,9 +7,9 @@
 > None
 
 ## Error Code & Message
-> | **Error Code** | **Error Message** |
-> |:---|:---|
-> | 401 | error message template |
+> | **Error Code** | **Enumeration** | **Error Message** |
+> |:---|:---|:---|
+> | 0| AudienceSDKOk | ok |
 
 ## Example
 ```C#
@@ -31,20 +31,97 @@ public void Refresh()
 > | String | scene_id |
 
 ## Error Code & Message
-> | **Error Code** | **Error Message** |
-> |:---|:---|
-> | 401 | error message template |
+> | **Error Code** | **Enumeration** | **Error Message** |
+> |:---|:---|:---|
+> | 0| AudienceSDKOk | ok |
 
 ## Example
 ```C#
 public void LoadScene()
 {
-    var error_code = AudienceSDK.Audience.Context.LoadScene(this.CachedProfiles[sceneIndex].SceneId);
-                Debug.LogFormat("AudienceSDK.LoadProfile: {0}", error_code);
-            }
-            else
-            {
-                Debug.LogFormat("Scene:{0} not found.", configData.sceneName);
-            }
-        }
+    var error_code = AudienceSDK.Audience.Context.LoadScene(scene_id);
+    Debug.LogFormat("AudienceSDK.LoadScene: {0}", error_code);
+}
+```
+
+# public int UnloadScene()
+
+## Description
+> Unload the scene
+
+## Parameter
+> None
+
+## Error Code & Message
+> | **Error Code** | **Enumeration** | **Error Message** |
+> |:---|:---|:---|
+> | 0| AudienceSDKOk | ok |
+
+## Example
+```C#
+public void UnloadScene()
+{
+    var error_code = AudienceSDK.Audience.Context.UnloadScene();
+    Debug.LogFormat("AudienceSDK.UnloadScene: {0}", error_code);
+}
+```
+
+# public int Start()
+
+## Description
+> Start the live stream with the loaded scene
+
+## Parameter
+> None
+
+## Error Code & Message
+> | **Error Code** | **Enumeration** | **Error Message** |
+> |:---|:---|:---|
+> | 0| AudienceSDKOk | ok |
+
+## Example
+```C#
+public IEnumerator StartStreamCoroutine()
+{
+    Debug.LogFormat("AudienceSDK.Start");
+    Task<int> task = Task.Run(() => AudienceSDK.Audience.Context.Start());
+
+    while (!task.IsCompleted)
+    {
+        yield return null;
+    }
+
+    var error_code = task.Result;
+    Debug.LogFormat("AudienceSDK.Start completed: {0}", error_code);
+}
+```
+
+# public int Stop()
+
+## Description
+> Stop the live stream
+
+## Parameter
+> None
+
+## Error Code & Message
+> | **Error Code** | **Enumeration** | **Error Message** |
+> |:---|:---|:---|
+> | 0| AudienceSDKOk | ok |
+
+## Example
+```C#
+public IEnumerator StopStreamCoroutine()
+{
+    Debug.LogFormat("AudienceSDK.Stop");
+    Task<int> task = Task.Run(() => AudienceSDK.Audience.Context.Stop());
+
+    while (!task.IsCompleted)
+    {
+        yield return null;
+    }
+
+    var error_code = task.Result;
+    Debug.LogFormat("AudienceSDK.Stop completed: {0}", error_code);
+}
 ```
