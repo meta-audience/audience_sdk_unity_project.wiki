@@ -1,6 +1,6 @@
-# GET /about/stats
+# public int RefreshProfileList()
 
-## Rate limits
+## # * Des
 > *No known rate limit*
 
 ## Request
