@@ -146,97 +146,107 @@
 > | PeerInfoListChangedType| peer_info_list_changed_type|
 > | NativePeerInfo| native_peer_info|
 
-# Action<string, NativePeerCameraData> PeerCameraDataReceived
+# public Action<ChatConnectionState> ChatConnectionStateChanged
 
 ## Description
-> Triggered when receiving peer camera data
+> Triggered when chat connection state has changed
 
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
-> | string| peer_camera_id|
-> | NativePeerCameraData| native_peer_camera_data|
+> | ChatConnectionState| chat_connection_state|
 
-# Action<string, NativePeerCameraData> PeerCameraDataReceived
+# public Action<string, PlatformConnectionState> PlatformConnectionStateChanged
 
 ## Description
-> Triggered when receiving peer camera data
+> Triggered when platform connection state has changed
 
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
-> | string| peer_camera_id|
-> | NativePeerCameraData| native_peer_camera_data|
-# Action<string, NativePeerCameraData> PeerCameraDataReceived
+> | string| platform|
+> | PlatformConnectionState| platform_connection_state|
+
+# public Action<bool> ChatMuteEmojiChanged
 
 ## Description
-> Triggered when receiving peer camera data
+> Triggered when chat mute emoji changed
 
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
-> | string| peer_camera_id|
-> | NativePeerCameraData| native_peer_camera_data|
-# Action<string, NativePeerCameraData> PeerCameraDataReceived
+> | bool | enable|
+
+# public Action<int, string> LoadSceneFailed
 
 ## Description
-> Triggered when receiving peer camera data
+> Triggered when load scene failed
 
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
-> | string| peer_camera_id|
-> | NativePeerCameraData| native_peer_camera_data|
-# Action<string, NativePeerCameraData> PeerCameraDataReceived
+> | int | error_code|
+> | string | error_message|
+
+# public Action<int, string> UnloadSceneFailed
 
 ## Description
-> Triggered when receiving peer camera data
+> Triggered when unload scene failed
 
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
-> | string| peer_camera_id|
-> | NativePeerCameraData| native_peer_camera_data|
-# Action<string, NativePeerCameraData> PeerCameraDataReceived
+> | int | error_code|
+> | string | error_message|
+
+
+# public Action<string, string> DefaultAudioDeviceChanged
 
 ## Description
-> Triggered when receiving peer camera data
+> Triggered when default audio device changed
 
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
-> | string| peer_camera_id|
-> | NativePeerCameraData| native_peer_camera_data|
-        public Action<int, string> ErrorOccured { get; set; }
+> | string | old_device_id|
+> | string | new_device_id|
+
+# public Action OnDefaultAudioDeviceChangedAlert
+
+## Description
+> Triggered when default audio device changed alert
+
+## Parameter
+> None
+
+# public Action<string> OnScanSceneObjectError
+
+## Description
+> Triggered when scan scene object error
+
+## Parameter
+> | **Attribute** | **Parameter** |
+> |:---|:---|
+> | string | object_id|
+
+# public Action<int, string> ErrorOccured
+
+## Description
+> Triggered when error occurred
+
+## Parameter
+> | **Attribute** | **Parameter** |
+> |:---|:---|
+> | int | error_code|
+> | string | error_message|
+
 
         
+
+
+
+
+
+
         
 
-
-
- 
-        public Action<string, NativePeerEmojiData> PeerEmojiDataReceived { get; set; }
-
-        public Action<string, NativePeerMessageData> PeerMessageReceived { get; set; }
-
-        public Action<ChatConnectionState> ChatConnectionStateChanged { get; set; }
-
-        public Action<string, PlatformConnectionState> PlatformConnectionStateChanged { get; set; }
-
-        public Action<bool> ChatMuteEmojiChanged { get; set; }
-
-        public Action<string> ChatMessageReceived { get; set; }
-
-        public Action<int, string> LoginFailed { get; set; }
-
-        public Action<int, string> LogoutFailed { get; set; }
-
-        public Action<int, string> LoadSceneFailed { get; set; }
-
-        public Action<int, string> UnloadSceneFailed { get; set; }
-
-        public Action<string, string> DefaultAudioDeviceChanged { get; set; }
-
-        public Action OnDefaultAudioDeviceChangedAlert { get; set; }
-
-        public Action<string> OnScanSceneObjectError { get; set; }
