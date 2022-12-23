@@ -8,4 +8,5 @@ Please check out the [README.md](/Consumer-TMXRLAB/audience_sdk_unity_project/bl
 * [Initialization & Uninitialization](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Initialization-&-Uninitialization)
 * [Live Streaming](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Live-Streaming)
 * [Chat Room (VR Emojis)](https://adc.github.trendmicro.com/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Chat-Room-(VR-Emojis))
+* [Action](https://adc.github.trendmicro.com/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Actions)
 
