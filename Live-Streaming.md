@@ -44,27 +44,21 @@ public void LoadScene()
 }
 ```
 
-# public int UnloadScene()
+# public int SaveScene(bool forceUpdate)
 
 ## Description
-> Unload the scene
+> save your scene to audence web server, forceUpdate is to make sure you want to overwrite the scene settings even if the scene settings have been modified such as audience scene settings webpage.
 
 ## Parameter
-> None
+> | **Attribute** | **Parameter** |
+> |:---|:---|
+> | bool | forceUpdate |
 
 ## Error Code & Message
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
 
-## Example
-```C#
-public void UnloadScene()
-{
-    var error_code = AudienceSDK.Audience.Context.UnloadScene();
-    Debug.LogFormat("AudienceSDK.UnloadScene: {0}", error_code);
-}
-```
 
 # public int Start()
 
