@@ -5,7 +5,7 @@ Welcome to the audience SDK documentation!
 Please check out the [README.md](/Consumer-TMXRLAB/audience_sdk_unity_project/blob/main/README.md)
 
 # Documentation
-
+* [Initialization & Uninitialization](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Initialization-&-Uninitialization)
 * [Live Streaming](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Live-Streaming)
 
 # About group & profiles endpoints
