@@ -119,3 +119,28 @@ public IEnumerator StopStreamCoroutine()
     Debug.LogFormat("AudienceSDK.Stop completed: {0}", error_code);
 }
 ```
+
+# public void GetUserChannelsPageURL(userChannelsPageURL, ref userChannelsPageURLBufferSize)
+
+## Description
+> get user channgel page url, use this API to create a share link to share your live steam
+
+## Parameter
+> | **Attribute** | **Parameter** |
+> |:---|:---|
+> | string | userChannelsPageURL |
+> | int | userChannelsPageURLBufferSize |
+
+## Error Code & Message
+> | **Error Code** | **Enumeration** | **Error Message** |
+> |:---|:---|:---|
+> | 0| AudienceSDKOk | ok |
+
+## Example
+```C#
+public void GetStreamUrl() {
+    var userChannelsPageURLBufferSize = 1024;
+    var userChannelsPageURL = new StringBuilder(userChannelsPageURLBufferSize);
+    var rc = AudienceSDK.Audience.Context.GetUserChannelsPageURL(userChannelsPageURL, ref userChannelsPageURLBufferSize);
+}
+```
