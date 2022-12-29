@@ -1,4 +1,4 @@
-# public Action<LogonState> LogonStateChanged :)
+# public Action<LogonState> LogonStateChanged 
 
 ## Description
 > Triggered when logon state changed
