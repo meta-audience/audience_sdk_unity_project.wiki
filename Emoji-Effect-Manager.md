@@ -1,3 +1,8 @@
+# public AudienceReturnCode SetIsEmojiAttachEmojiSpawner(bool value)
+
+## Description
+> (你好 Jonny 請補:D)
+
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
