@@ -9,4 +9,6 @@ Please check out the [README.md](/Consumer-TMXRLAB/audience_sdk_unity_project/bl
 * [Live Streaming](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Live-Streaming)
 * [Chat Room (VR Emojis)](https://adc.github.trendmicro.com/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Chat-Room-(VR-Emojis))
 * [Action](https://adc.github.trendmicro.com/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Actions)
+* [Emoji Avatar Manager](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Emoji-Avatar-Manager)
+* [Emoji Effect Manager](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Emoji-Effect-Manager)
 
