@@ -35,7 +35,8 @@
 # public AudienceReturnCode SetEmojiAvatarPositionGenerateAlgorithm(EmojiAvatarPositionGenerateAlgorithmBase algo)
 
 ## Description
-> (你好 Jonny 請補 :D)
+> 中文:設定演算法決定 Emoji Spawners 的生成位置. 當不做任何設定時, audience 將使用預設的演算法..  
+> 英文:Setting algorithm determines the generation position of Emoji Spawners. When nothing is set, the audience will use the default algorithm.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
