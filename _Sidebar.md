@@ -14,4 +14,4 @@
 
 # For SDK Interface
 * [Audience Camera Behaviour Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/AudienceCameraBehaviourBase)
-* [Emoji Avatar Position Generate Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/EmojiAvatarPositionGenerateAlgorithmBase)
+* [Emoji Avatar Position Generate Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Emoji-Avatar-Position-Generate-Algorithm-Base)
