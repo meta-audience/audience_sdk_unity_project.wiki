@@ -1,0 +1,1 @@
+Game developer can extend this interface to define camera behaviour.
