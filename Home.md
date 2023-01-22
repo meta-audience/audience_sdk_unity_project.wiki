@@ -12,3 +12,7 @@ Please check out the [README.md](/Consumer-TMXRLAB/audience_sdk_unity_project/bl
 * [Emoji Avatar Manager](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Emoji-Avatar-Manager)
 * [Emoji Effect Manager](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Emoji-Effect-Manager)
 
+* [Audience Camera Behaviour Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Audience-Camera-Behaviour-Base)
+* [Camera Move Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Camera-Move-Algorithm-Base)
+* [Emoji Avatar Position Generate Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Emoji-Avatar-Position-Generate-Algorithm-Base)
+
