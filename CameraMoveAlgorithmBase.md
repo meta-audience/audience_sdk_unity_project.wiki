@@ -1,0 +1,1 @@
+Game developers can extend this interface to define how to move streaming cameras.
