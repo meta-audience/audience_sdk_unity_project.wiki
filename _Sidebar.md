@@ -13,4 +13,4 @@
 * [Emoji Effect Manager](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Emoji-Effect-Manager)
 
 # For SDK Interface
-* [EmojiAvatarPositionGenerateAlgorithmBase](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/EmojiAvatarPositionGenerateAlgorithmBase)
+* [Emoji Avatar Position Generate Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/EmojiAvatarPositionGenerateAlgorithmBase)
