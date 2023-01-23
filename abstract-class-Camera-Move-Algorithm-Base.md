@@ -1,5 +1,5 @@
 ## Description
-> 中文 : Game developers 可以繼承這個介面定義如何如何移動streaming cameras.  
+> 中文 : Game developers 可以繼承這個介面定義如何移動streaming cameras.  
 > 英文 : Game developers can extend this interface to define how to move streaming cameras.
 
 # protected void MoveCameras(Quaternion rotation, Vector3 position)
