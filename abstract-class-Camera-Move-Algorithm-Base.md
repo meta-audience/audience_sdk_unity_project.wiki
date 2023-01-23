@@ -15,6 +15,9 @@
 > | Quaternion  | rotation|
 > | Vector3  | position|
 
+> rotation : input rotation of the Transform in world space.  
+> position : input position of the Transform in world space.  
+
 ## Error Code & Message
 > None
 
