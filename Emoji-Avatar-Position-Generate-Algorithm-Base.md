@@ -1,1 +1,0 @@
-Game developers can extend this interface to define how to generate positions of emoji spawner.
