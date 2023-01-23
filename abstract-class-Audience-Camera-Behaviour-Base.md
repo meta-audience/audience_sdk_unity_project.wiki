@@ -23,7 +23,8 @@
 protected override void DelayedInit(AudienceSDK.Camera camera)
 {
     base.DelayedInit(camera);
-    // Do someting to initialze streaming cameras, like remove redundant components, or add camera post effects.  
+    // Do someting to initialze streaming cameras, like remove redundant components, 
+    // or add camera post effects.  
 }
 ```
 
