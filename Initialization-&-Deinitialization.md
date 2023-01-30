@@ -58,10 +58,10 @@ public void OnApplicationQuit()
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
-> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before |
-> | 7| AudienceSDKInvalidState | User did not call login in the logged out state |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 7| AudienceSDKInvalidState | User did not call login in the logged out state. |
 > | 8| AudienceSDKNetworkError | Network error, please check the status code and error message in logs. |
-> | 10| AudienceSDKAccountDataError| User Entered an incorrect user name or password |
+> | 10| AudienceSDKAccountDataError| User Entered an incorrect user name or password. |
 
 ## Example
 ```C#
@@ -86,8 +86,8 @@ public void Login()
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
-> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before |
-> | 7| AudienceSDKInvalidState | User did not call logout in the logged in state |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 7| AudienceSDKInvalidState | User did not call logout in the logged in state. |
 > | 8| AudienceSDKNetworkError | Network error, please check the status code and error message in logs. |
 
 ## Example
