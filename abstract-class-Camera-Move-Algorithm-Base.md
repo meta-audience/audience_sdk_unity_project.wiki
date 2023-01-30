@@ -1,12 +1,14 @@
 ## Description
-> Game developers can extend this interface to define how to move streaming cameras.
+> If game developers want to move audience camera, you could extend CameraMoveAlgorithmBase,  
+> then calculate the world coordinates and set the information to the audience camera by  
+> calling MoveCameras(rotation, positon).  
+> Game developers can do these calculations in Update() LateUpdate() or FixedUpdate() etc...  
+> You can refer to example : DefaultDockCameraAlgorithm.cs or DefaultFollowCameraAlgorithm.cs  
 
 # protected void MoveCameras(Quaternion rotation, Vector3 position, bool allowSceneSettingsOffset)
 
 ## Description
-> Move streaming cameras to the new world coordinates and assign the new amount of rotation.  
-> parameter allowSceneSettingsOffset Move the camera to a specific position and rotation and   
-> let the camera retain the scene setting offset (rotation and position) on the audience Websiste after it has been moved.
+> Move cameras to specific world space rotation and position.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
@@ -22,3 +24,28 @@
 ## Error Code & Message
 > None
 
+## Example
+```C#
+public class DefaultFollowCameraAlgorithm : CameraMoveAlgorithmBase
+{
+        protected override void Start()
+        {
+            base.Start();
+            if (this._followTarget) {
+                this.MoveCameras(this._followTarget.rotation, this._followTarget.position, false);
+                // Do something init move algorithm
+            }
+        }
+
+        private void FixedUpdate()
+        {
+            if (this._followTarget)
+            {
+                // Calculate target rotation and position then call MoveCameras.
+                this.MoveCameras(rotation, position, false);
+                this._lastRotation = rotation;
+                this._lastPosition = position;
+            }
+        }
+}
+```
