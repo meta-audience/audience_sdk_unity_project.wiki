@@ -11,6 +11,7 @@
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
 
+
 ## Example
 ```C#
 public void Initialize()
@@ -20,10 +21,10 @@ public void Initialize()
 }
 ```
 
-# public int Dispose()
+# public int Deinitialize()
 
 ## Description
-> Dispose(Uninitialize) the audience SDK
+> Deinitialize the audience SDK
 
 ## Parameter
 > None
@@ -35,10 +36,10 @@ public void Initialize()
 
 ## Example
 ```C#
-public void Uninitialize()
+public void OnApplicationQuit()
 {
-    Debug.Log("Audience.Dispose();");
-    AudienceSDK.Audience.Dispose();
+    Debug.Log("OnApplicationQuit()");
+    AudienceSDK.Audience.Deinitialize();
 }
 ```
 
@@ -57,6 +58,9 @@ public void Uninitialize()
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before |
+> | 7| AudienceSDKInvalidState | User did not call login in the logged out state |
+> | 10| AudienceSDKAccountDataError| User Entered an incorrect user name or password |
 
 ## Example
 ```C#
