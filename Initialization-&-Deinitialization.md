@@ -85,6 +85,8 @@ public void Login()
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before |
+> | 7| AudienceSDKInvalidState | User did not call logout in the logged in state |
 
 ## Example
 ```C#
