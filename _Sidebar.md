@@ -1,5 +1,5 @@
 # For Plugin API
-* [Initialization & Uninitialization](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Initialization-&-Uninitialization)
+* [Initialization & Uninitialization](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Initialization-&-Deinitialization)
 * [Live Streaming](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Live-Streaming)
 * [Chat Room (VR Emojis)](https://adc.github.trendmicro.com/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Chat-Room-(VR-Emojis))
 
