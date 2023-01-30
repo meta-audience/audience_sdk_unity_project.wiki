@@ -13,6 +13,11 @@
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 7| AudienceSDKInvalidState | User did not get chat channels in the logged in state. |
+> | 13 | AudienceSDKDataNotFound | The Database did not find the user's chat channels. |
+> | 301| AudienceSDKUnauthorized | User did not get chat channels in the logged in state. |
+> | 302| AudienceSDKInvalidState | User does not have permission to get chat channels. |
 
 
 # public int ConnectChatroom(string platform, string channel)
@@ -30,6 +35,7 @@
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
 
 # public int DisconnectChatroom(string platform)
 
