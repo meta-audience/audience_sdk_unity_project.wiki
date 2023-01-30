@@ -5,7 +5,7 @@ Welcome to the audience SDK documentation!
 Please check out the [README.md](/Consumer-TMXRLAB/audience_sdk_unity_project/blob/main/README.md)
 
 # Documentation
-* [Initialization & Uninitialization](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Initialization-&-Deinitialization)
+* [Initialization & Deinitialization](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Initialization-&-Deinitialization)
 * [Live Streaming](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Live-Streaming)
 * [Chat Room (VR Emojis)](https://adc.github.trendmicro.com/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Chat-Room-(VR-Emojis))
 * [Action](https://adc.github.trendmicro.com/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Actions)
