@@ -15,7 +15,7 @@ and find the log files after executing the game.
 
 # Log settings
 There is a file `audience_log_config.json` under `Assets\audience-union-sdk\Plugins\logs`  
-You can use this file to switch on/off the logs or set log level.
+You can switch on/off the logs or set log level through this file.
 
 
 
