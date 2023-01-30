@@ -61,7 +61,7 @@ public void OnApplicationQuit()
 > | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
 > | 7| AudienceSDKInvalidState | User did not call login in the logged out state. |
 > | 8| AudienceSDKNetworkError | Network error, please check the status code and error message in logs. |
-> | 10| AudienceSDKAccountDataError| User Entered an incorrect user name or password. |
+> | 10| AudienceSDKAccountDataError| User entered an incorrect user name or password. |
 
 ## Example
 ```C#
@@ -89,6 +89,7 @@ public void Login()
 > | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
 > | 7| AudienceSDKInvalidState | User did not call logout in the logged in state. |
 > | 8| AudienceSDKNetworkError | Network error, please check the status code and error message in logs. |
+> | 302| kAudienceSDKForbidden | User does not have permission to call logout. |
 
 ## Example
 ```C#
