@@ -5,7 +5,8 @@
 
 ## Description
 > Move streaming cameras to the new world coordinates and assign the new amount of rotation.  
-> parameter allowSceneSettingsOffset allows the camera to retain the scene setting offset(rotation and position) after it has been moved.
+> parameter allowSceneSettingsOffset Move the camera to a specific position and rotation and   
+> let the camera retain the scene setting offset (rotation and position) on the audience Websiste after it has been moved.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
@@ -15,8 +16,8 @@
 > | Boolean | allowSceneSettingsOffset |
 
 > rotation : input rotation of the Transform in world space.  
-> position : input position of the Transform in world space.
-> allowSceneSettingsOffset : Allows the camera to retain the scene setting offset(rotation and position) after it has been moved.
+> position : input position of the Transform in world space.  
+> allowSceneSettingsOffset : Move the camera to a specific position and rotation and let the camera retain the scene setting offset (rotation and position) on the audience Websiste after it has been moved.
 
 ## Error Code & Message
 > None
