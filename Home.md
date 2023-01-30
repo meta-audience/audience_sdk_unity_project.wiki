@@ -16,3 +16,5 @@ Please check out the [README.md](/Consumer-TMXRLAB/audience_sdk_unity_project/bl
 * [Camera Move Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/abstract-class-Camera-Move-Algorithm-Base)
 * [Emoji Avatar Position Generate Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Interface-Emoji-Avatar-Position-Generate-Algorithm-Base)
 
+* [Plugin Logs](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Plugin-logs)
+
