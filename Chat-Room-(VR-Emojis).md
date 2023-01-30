@@ -36,6 +36,7 @@
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
 > | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 22| AudienceNetworkTimeOut| Request connect chatroom but timeout. |
 
 # public int DisconnectChatroom(string platform)
 
@@ -51,6 +52,8 @@
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 22| AudienceNetworkTimeOut| Request disconnect chatroom but timeout. |
 
 # public int MuteEmoji(bool enable)
 
@@ -66,4 +69,6 @@
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 7| AudienceSDKInvalidState | The mute status of User input is the same as the current status. |
 
