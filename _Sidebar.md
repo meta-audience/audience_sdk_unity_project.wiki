@@ -16,3 +16,6 @@
 * [Audience Camera Behaviour Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/abstract-class-Audience-Camera-Behaviour-Base)
 * [Camera Move Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/abstract-class-Camera-Move-Algorithm-Base)
 * [Emoji Avatar Position Generate Algorithm Base](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Interface-Emoji-Avatar-Position-Generate-Algorithm-Base)
+
+# About logs
+* [Plugin logs](/Consumer-TMXRLAB/audience_sdk_unity_project/wiki/Plugin-logs)
