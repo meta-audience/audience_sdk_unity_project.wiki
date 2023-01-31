@@ -1,7 +1,7 @@
 # public AudienceReturnCode SetEmojiAvatarFollowTarget(Transform target)
 
 ## Description
-> Set a target for the Emoji spawners to surround and follow the target.
+> Set a target for the Emoji spawners to surround and follow it.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
@@ -33,7 +33,8 @@
 # public AudienceReturnCode SetEmojiAvatarPositionGenerateAlgorithm(EmojiAvatarPositionGenerateAlgorithmBase algo)
 
 ## Description
-> Setting algorithm determines the generation position of Emoji Spawners. When nothing is set, the audience will use the default algorithm.
+> Set the algorithm to determine the generation position of Emoji Spawners. 
+> If nothing is set, the audience will use the default algorithm.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
