@@ -18,10 +18,10 @@
 > | Quaternion  | rotation|
 > | Vector3  | position|
 > | Boolean | allowSceneSettingsOffset |
-
-> rotation : Input the rotation of the Transform in world space.  
-> position : Input the position of the Transform in world space.  
-> allowSceneSettingsOffset : Make the camera to a specific position and rotation and keep the scene setting offset (rotation and position) on the audience Websiste after moving.
+>
+> * rotation : Input the rotation of the Transform in world space.  
+> * position : Input the position of the Transform in world space.  
+> * allowSceneSettingsOffset : Make the camera to a specific position and rotation and keep the scene setting offset (rotation and position) on the audience Websiste after moving.
 
 ## Error Code & Message
 > None
