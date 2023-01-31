@@ -10,8 +10,8 @@
 > | **Attribute** | **Parameter** |
 > |:---|:---|
 > | AudienceSDK.Camera | camera |
-
-> camera : camera settings from the audience scene setting.  
+>
+> camera : The settings of camera in the audience scene setting.  
 
 ## Error Code & Message
 > None
