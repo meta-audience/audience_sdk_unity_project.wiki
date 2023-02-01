@@ -1,12 +1,12 @@
 # About Logs
 We implement the core streaming function by calling the audience_plugin API.  
-Game developers can find logs in the following places for trouble shooting.
+Game developers can find logs in the following places for troubleshooting.
 
 ## Unity Editor
 > `Assets\audience-unity-sdk\Plugins\logs`
 
 ## Executable
-> If Game developers build an executable, there will no folder of logs folder by default.  
+> If Game developers build an executable, there will be no logs folder by default.  
 > They can copy the folder from path `Assets\audience-unity-sdk\Plugins\logs` to `<Build Folder>\<Product Name>_Data\Plugins\<Build Architecture>\` and find the log files after executing the game.
 >
 > Take audience_sdk_unity_project as an example:  
@@ -14,4 +14,4 @@ Game developers can find logs in the following places for trouble shooting.
 
 # Log Settings
 There is a file `audience_log_config.json` under `Assets\audience-union-sdk\Plugins\logs`.
-You can switch on/off to enable/disable the logs or set log level by this file.
+You can switch on/off to enable/disable the logs or set log level in this file.
