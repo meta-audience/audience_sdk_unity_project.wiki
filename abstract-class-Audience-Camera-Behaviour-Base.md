@@ -4,14 +4,14 @@
 # protected virtual void DelayedInit(AudienceSDK.Camera camera)  
 
 ## Description
-> When a streaming camera is generated, game developers may override the function and initialize the streaming camera after the base class is initialized.
+> When a streaming camera is generated, game developers may override this function to initialize the streaming camera. It would be called after the base class being initialized.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
 > |:---|:---|
 > | AudienceSDK.Camera | camera |
 >
-> camera : The settings of camera in the audience scene setting.  
+> camera : The settings of a camera in the audience scene settings.  
 
 ## Error Code & Message
 > None
@@ -21,7 +21,7 @@
 protected override void DelayedInit(AudienceSDK.Camera camera)
 {
     base.DelayedInit(camera);
-    // Do someting to initialze streaming cameras, like remove redundant components, 
+    // Do something to initialize the streaming camera, like remove redundant components, 
     // or add camera post effects.  
 }
 ```
