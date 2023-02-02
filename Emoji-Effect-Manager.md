@@ -1,7 +1,7 @@
 # public AudienceReturnCode SetIsEmojiAttachEmojiSpawner(bool value)
 
 ## Description
-> Decide if the Emojis move with the Emoji spawner.
+> Decide if the Emojis move with the Emoji Spawner.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
