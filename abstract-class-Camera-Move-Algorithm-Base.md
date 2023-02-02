@@ -1,6 +1,6 @@
 ## Description
 > If game developers want to move audience camera, they can:
->   1. Make a class which inherits CameraMoveAlgorithmBase.
+>   1. Make a class which extends CameraMoveAlgorithmBase.
 >   2. Calculate the world coordinates.
 >   3. Set the rotation/position to the audience cameras by calling `MoveCameras(rotation, position)`.
 >
