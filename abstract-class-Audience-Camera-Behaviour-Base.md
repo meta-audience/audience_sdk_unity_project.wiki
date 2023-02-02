@@ -1,5 +1,5 @@
 ## Description
-> Game developers can extend this interface to define camera behaviour.
+> Developers can extend this interface to define camera behaviour.
 
 # protected virtual void DelayedInit(AudienceSDK.Camera camera)  
 
