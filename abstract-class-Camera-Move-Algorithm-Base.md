@@ -1,10 +1,10 @@
 ## Description
-> If game developers want to move audience camera, they can:
+> If developers want to move audience camera, they can:
 >   1. Make a class which extends CameraMoveAlgorithmBase.
 >   2. Calculate the world coordinates.
 >   3. Set the rotation/position to the audience cameras by calling `MoveCameras(rotation, position)`.
 >
-> Game developers can do these calculations in Update(), LateUpdate() or FixedUpdate(), etc...  
+> Developers can do these calculations in Update(), LateUpdate() or FixedUpdate(), etc...  
 > Please refer to examples: `DefaultDockCameraAlgorithm.cs` or `DefaultFollowCameraAlgorithm.cs`.
 
 # protected void MoveCameras(Quaternion rotation, Vector3 position, bool allowSceneSettingsOffset)
