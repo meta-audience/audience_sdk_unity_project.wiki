@@ -21,7 +21,7 @@
 >
 > * rotation : Input the rotation of the camera in world space.  
 > * position : Input the position of the camera in world space.  
-> * allowSceneSettingsOffset : Make the camera to a specific position and rotation and keep the scene setting offset (rotation and position) on the audience website after moving.
+> * allowSceneSettingsOffset : Set the cameras to a specific position and rotation and keep the scene setting offset (rotation and position) on the audience website after moving.
 
 ## Error Code & Message
 > None
