@@ -11,6 +11,7 @@
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
 
+
 ## Example
 ```C#
 public void Initialize()
@@ -20,10 +21,10 @@ public void Initialize()
 }
 ```
 
-# public int Dispose()
+# public int Deinitialize()
 
 ## Description
-> Dispose(Uninitialize) the audience SDK
+> Deinitialize the audience SDK
 
 ## Parameter
 > None
@@ -35,17 +36,17 @@ public void Initialize()
 
 ## Example
 ```C#
-public void Uninitialize()
+public void OnApplicationQuit()
 {
-    Debug.Log("Audience.Dispose();");
-    AudienceSDK.Audience.Dispose();
+    Debug.Log("OnApplicationQuit()");
+    AudienceSDK.Audience.Deinitialize();
 }
 ```
 
 # public int Login()
 
 ## Description
-> login into audience web server, you have to login to get the scene list
+> Login into audience web server, you have to login to get the scene list
 
 ## Parameter
 > | **Attribute** | **Parameter** |
@@ -57,6 +58,10 @@ public void Uninitialize()
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 7| AudienceSDKInvalidState | User did not call login in the logged out state. |
+> | 8| AudienceSDKNetworkError | Network error, please check the status code and error message in logs. |
+> | 10| AudienceSDKAccountDataError| User entered an incorrect user name or password. |
 
 ## Example
 ```C#
@@ -81,6 +86,10 @@ public void Login()
 > | **Error Code** | **Enumeration** | **Error Message** |
 > |:---|:---|:---|
 > | 0| AudienceSDKOk | ok |
+> | 1| AudienceSDKNotInited | The audience SDK did not call initialize() before. |
+> | 7| AudienceSDKInvalidState | User did not call logout in the logged in state. |
+> | 8| AudienceSDKNetworkError | Network error, please check the status code and error message in logs. |
+> | 302| AudienceSDKForbidden | User does not have permission to call logout. |
 
 ## Example
 ```C#

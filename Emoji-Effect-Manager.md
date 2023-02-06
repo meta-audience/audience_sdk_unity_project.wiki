@@ -1,0 +1,14 @@
+# public AudienceReturnCode SetIsEmojiAttachEmojiSpawner(bool value)
+
+## Description
+> Decide if the Emojis move with the Emoji Spawner.
+
+## Parameter
+> | **Attribute** | **Parameter** |
+> |:---|:---|
+> | bool | value |
+
+## Error Code & Message
+> | **Error Code** | **Enumeration** | **Error Message** |
+> |:---|:---|:---|
+> | 0| AudienceSDKOk | ok |  
