@@ -46,7 +46,7 @@ public void OnApplicationQuit()
 # public int Login()
 
 ## Description
-> login into audience web server, you have to login to get the scene list
+> Login into audience web server, you have to login to get the scene list
 
 ## Parameter
 > | **Attribute** | **Parameter** |
