@@ -5,7 +5,7 @@ Welcome to the audience SDK documentation!
 Please check out the [README.md](https://github.com/meta-audience/audience_sdk_unity_project/blob/main/README.md)
 
 # Documentation
-* [Initialization & Deinitialization](../Initialization-&-Deinitialization)
+* [Initialization & Deinitialization](../wiki/Initialization-&-Deinitialization)
 * [Live Streaming](../wiki/Live-Streaming)
 * [Chat Room (VR Emojis)](../wiki/Chat-Room-(VR-Emojis))
 * [Action](../wiki/Actions)
