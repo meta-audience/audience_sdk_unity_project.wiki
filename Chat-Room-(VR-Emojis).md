@@ -23,7 +23,7 @@
 # public int ConnectChatroom(string platform, string channel)
 
 ## Description
-> connect to the chat room (youtube/twitch) with channel id acquired from the channel list
+> Connect to the chat room (youtube/twitch) with channel id acquired from the channel list
 
 ## Parameter
 > | **Attribute** | **Parameter** |
@@ -58,7 +58,7 @@
 # public int MuteEmoji(bool enable)
 
 ## Description
-> mute/unmute emojis, if you mute the VR emojis, you won't receive any emojis even there are emojis sending from either of the chat platform
+> Mute/Unmute emojis, if you mute the VR emojis, you won't receive any emojis even there are emojis sending from either of the chat platform
 
 ## Parameter
 > | **Attribute** | **Parameter** |
