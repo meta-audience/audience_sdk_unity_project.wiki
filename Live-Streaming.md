@@ -56,7 +56,7 @@ public void LoadScene()
 # public int SaveScene(bool forceUpdate)
 
 ## Description
-> save your scene to audence web server, forceUpdate is to make sure you want to overwrite the scene settings even if the scene settings have been modified such as audience scene settings webpage.
+> Save your scene to audence web server, forceUpdate is to make sure you want to overwrite the scene settings even if the scene settings have been modified such as audience scene settings webpage.
 
 ## Parameter
 > | **Attribute** | **Parameter** |
@@ -145,7 +145,7 @@ public IEnumerator StopStreamCoroutine()
 # public void GetUserChannelsPageURL(userChannelsPageURL, ref userChannelsPageURLBufferSize)
 
 ## Description
-> get user channgel page url, use this API to create a share link to share your live steam
+> Get user channgel page url, use this API to create a share link to share your live steam
 
 ## Parameter
 > | **Attribute** | **Parameter** |
